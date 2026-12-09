@@ -1,3 +1,5 @@
+[![Architecture diagram of puneeth-sarji/major-project](https://gitdiagram.com/puneeth-sarji/major-project/diagram.png)](https://gitdiagram.com/puneeth-sarji/major-project?utm_source=readme&utm_medium=picture)
+
 # CloudSentinel: AI-Powered Cloud Threat Detection & Automated SOC Response
 
 ![CloudSentinel Architecture](cloudsentinel-architecture.png)
